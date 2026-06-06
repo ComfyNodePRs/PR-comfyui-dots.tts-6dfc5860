@@ -40,9 +40,10 @@ git clone https://github.com/wanaigc/comfyui-dots.tts.git
 
 ```
 ComfyUI/models/TTS/
-├── dots.tts-base/        # rednote-hilab/dots.tts-base
-├── dots.tts-soar/        # rednote-hilab/dots.tts-soar  (推荐)
-└── dots.tts-mf/          # rednote-hilab/dots.tts-mf
+└── rednote-hilab/
+    ├── dots.tts-base/
+    ├── dots.tts-soar/  (推荐)
+    └── dots.tts-mf/
 ```
 
 插件会自动扫描该目录，模型会出现在下拉菜单中。
